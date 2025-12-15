@@ -9,7 +9,7 @@
 [![Maintenance](https://img.shields.io/badge/maintained%3F-yes-green.svg)](https://github.com/Naereen/StrapDown.js/graphs/commit-activity)
 ![GitHub stars](https://img.shields.io/github/stars/EPIC-Lab/Awesome-Diffusion-Acceleration-Cache.svg?style=social)
 
-👐👐 If you would like to contribute to this repository, feel free to email me at `ljc.mytcl@gmail.com`! 👐👐
+👐👐 If you would like to contribute to this repository, feel free to email me at `ljc.mytcl@gmail.com` ～ 👐👐
 
 </p>
 
